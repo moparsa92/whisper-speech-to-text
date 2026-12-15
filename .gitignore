@@ -1,0 +1,19 @@
+# Your recordings stay on your computer
+audio/*
+!audio/README.md
+*.wav
+*.mp3
+*.flac
+*.m4a
+# Outputs
+transcripts.csv
+embeddings.npz
+spectrogram.png
+# Python / editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.spyproject/
+.idea/
+.vscode/
+.DS_Store

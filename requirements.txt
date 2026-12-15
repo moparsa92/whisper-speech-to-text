@@ -1,0 +1,9 @@
+torch
+transformers
+librosa
+soundfile
+matplotlib
+pandas
+numpy
+jiwer
+tqdm
